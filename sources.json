@@ -1,0 +1,11 @@
+[
+ {"id":"city-free","name":"문경시청","board":"자유게시판","url":"https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304010000&ptIdx=23","type":"portal","enabled":true},
+ {"id":"city-promo","name":"문경시청","board":"시민홍보게시판","url":"https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304020000&ptIdx=24","type":"portal","enabled":true,"promotion":true},
+ {"id":"city-praise","name":"문경시청","board":"칭찬합시다","url":"https://www.gbmg.go.kr/portal/bbs/list.do?mId=0304030000&ptIdx=25","type":"portal","enabled":true},
+ {"id":"edu-free","name":"문경시 평생학습관","board":"자유게시판","url":"https://www.gbmg.go.kr/edu/bbs/list.do?mId=0404000000&ptIdx=216","type":"portal","enabled":true},
+ {"id":"council-free","name":"문경시의회","board":"자유게시판","url":"https://council.gbmg.go.kr/kr/freeBBS.do","type":"council","enabled":true,"note":"공식 메뉴 주소 확인, 실제 목록 접근 확인 필요"},
+ {"id":"tour-free","name":"문경관광진흥공단","board":"자유게시판","url":"https://www.mgtpcr.or.kr/web/board.do?menuIdx=341","type":"tour","enabled":false,"note":"로그인 안내 확인됨 · 자동 수집 보류"},
+ {"id":"edu-office","name":"문경교육지원청","board":"게시판 조사 대상","url":"https://www.gbe.kr/mg/main.do","enabled":false,"note":"공개 시민 게시판 주소 및 이용 조건 확인 필요"},
+ {"id":"culture","name":"문경문화원","board":"게시판 조사 대상","url":"https://www.mgcc.or.kr/","enabled":false,"note":"시민 게시판 여부 추가 확인 필요"},
+ {"id":"welfare","name":"문경시종합사회복지관","board":"게시판 조사 대상","url":"https://mgbokji.or.kr/","enabled":false,"note":"시민 게시판 여부 추가 확인 필요"}
+]
